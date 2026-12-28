@@ -55,7 +55,7 @@ Daymark is a source-available, completely free-to-use native SwiftUI planning ap
 
 ### Social Media Manager — `⌘7`
 - **Content Calendar** with **Month** (default) and **Week** views showing platform dots/chips and a selected-day pane.
-- **Content Pipeline** tracking all requested properties per post:
+- **Content Pipeline** tracking all these properties per post:
   - Platform (customizable list in Settings)
   - Planning (tick)
   - Scripting (tick)
@@ -79,16 +79,13 @@ Daymark is a source-available, completely free-to-use native SwiftUI planning ap
 - Quick-view popover showing today's latest tasks (configurable `1–8`, default `3`), important events (configurable `1–8`, default `3`), **Open Daymark**, and **Quit**.
 - Closing the main window keeps Daymark running quietly in the menu bar.
 
-### First-Time Setup & Offline Profile
-- Streamlined 2-step onboarding: **License (EULA)** acceptance and **Offline Profile** setup (name and optional profile photo) with an offline privacy disclaimer.
-
 ### Settings Window (`Daymark → Settings…`, `⌘,`)
 - **General**: Profile management, **Appearance** (`System` default, `Light`, `Dark`), **Defaults & Behavior** (journal timestamp format `24-Hour` / `12-Hour`, menu bar task/event limits, reminder sound toggle), and keyboard shortcuts.
 - **Customize**: Show/hide individual panels across Today, Reading List, Study Planner, Social Media, and Finances; configure annual reading goal, default reading sort, default calendar modes (`Month` / `Week`), custom social platforms; and **disable entire sections outright** (hiding them from the sidebar, shortcuts, menus, and pausing notifications while keeping existing data intact).
 - **Routines**: Edit default Morning, Night, and Weekly Maintenance templates and day.
 - **Finances**: Currency, number notation (`Indian` / `International`), monthly balance rollover toggle, spending/income categories, and payment modes with opening balances (including negative debit balances).
 - **Backups**: Storage location viewer, `Show in Finder`, `Export Backup…` (`.zip` archive), `Change Folder…`, `Refresh`, and storage summary.
-- **Reset**: Wipe all Daymark data (with warning and backup prompt) and restart from first-time setup.
+- **Reset**: Wipe all Daymark data and restart from first-time setup.
 - **About**: App description, website, GitHub repository, Donate link, copyright, and interactive EULA viewer.
 
 ---
